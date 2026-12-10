@@ -1,0 +1,34 @@
+# Cache das imagens e do CSS (7 dias / 1 dia). O HTML continua sem cache longa.
+# Se mudares uma destas imagens, dá-lhe um nome novo para os visitantes a verem logo.
+/logo.svg
+  Cache-Control: public, max-age=604800
+/logo-night.svg
+  Cache-Control: public, max-age=604800
+/palavrinha.svg
+  Cache-Control: public, max-age=604800
+/palavrinha-night.svg
+  Cache-Control: public, max-age=604800
+/palavrinha.png
+  Cache-Control: public, max-age=604800
+/flag-pt.png
+  Cache-Control: public, max-age=604800
+/flag-br.png
+  Cache-Control: public, max-age=604800
+/help.svg
+  Cache-Control: public, max-age=604800
+/stats.svg
+  Cache-Control: public, max-age=604800
+/contrast.svg
+  Cache-Control: public, max-age=604800
+/moon.svg
+  Cache-Control: public, max-age=604800
+/sun.svg
+  Cache-Control: public, max-age=604800
+/close.svg
+  Cache-Control: public, max-age=604800
+/fav.ico
+  Cache-Control: public, max-age=604800
+/share-img.png
+  Cache-Control: public, max-age=604800
+/css/*
+  Cache-Control: public, max-age=86400

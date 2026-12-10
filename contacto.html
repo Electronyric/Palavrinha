@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/fav.ico" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fale com o Palavrinha: sugestões, erros no jogo, palavras em falta ou questões de privacidade. Escreva para electronyric@gmail.com.">
+    <title>Contacto - Palavrinha</title>
+    <meta property="og:title" content="Contacto - Palavrinha" />
+    <meta property="og:description" content="Fale com o Palavrinha: sugestões, erros no jogo, palavras em falta ou questões de privacidade. Escreva para electronyric@gmail.com." />
+    <meta property="og:image" content="https://jogopalavrinha.com/share-img.png" />
+    <meta property="og:url" content="https://jogopalavrinha.com/contacto" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Palavrinha" />
+    <link rel="canonical" href="https://jogopalavrinha.com/contacto" />
+    <style>
+        :root {
+            --cor-fundo: #ffffff;
+            --cor-texto: #1a1a1b;
+        }
+
+        body.dark-mode {
+            --cor-fundo: #2c2c2e;
+            --cor-texto: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to bottom right, #eb984d, #3d9fc1);
+            background-attachment: fixed;
+            color: var(--cor-texto);
+        }
+
+        body.dark-mode {
+            background: linear-gradient(to bottom right, #2c1e4e, #1c3a5e);
+            background-attachment: fixed;
+        }
+
+        .container {
+            background-color: var(--cor-fundo);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 800px;
+            margin: 20px auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .header img {
+            width: 250px;
+            height: auto;
+            user-select: none;
+            -webkit-user-drag: none;
+        }
+        
+        h1, h2 {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .site-nav {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            font-size: 0.9rem;
+        }
+        .site-nav a {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="/" title="Voltar ao Jogo">
+                <img id="logo-image" src="/palavrinha.svg" alt="Logótipo Palavrinha">
+            </a>
+        </div>
+        <h1>Contacto</h1>
+        <p>Tem uma sugestão, encontrou um erro ou acha que falta uma palavra no dicionário? Gostamos de saber.</p>
+        <p><strong>Email:</strong> <a href="mailto:electronyric@gmail.com">electronyric@gmail.com</a></p>
+
+        <h2>Para nos ajudar a responder</h2>
+        <ul>
+            <li><strong>Erros no jogo:</strong> diga em que modo estava (Palavrinha do Dia, Infinito ou Desafio), em que variante (Portugal ou Brasil) e que browser ou telemóvel usa.</li>
+            <li><strong>Palavras em falta ou erradas:</strong> indique a palavra e, se possível, uma fonte, por exemplo o Dicionário Priberam.</li>
+            <li><strong>Privacidade:</strong> consulte também a <a href="/politica-de-privacidade">política de privacidade</a>.</li>
+        </ul>
+
+        <p><a href="/">Voltar ao Jogo</a></p>
+    </div>
+    <nav class="site-nav" aria-label="Ligações do site">
+        <a href="/">Jogar</a> ·
+        <a href="/blog">Blog</a> ·
+        <a href="/sobre">Sobre</a> ·
+        <a href="/contacto">Contacto</a> ·
+        <a href="/politica-de-privacidade">Privacidade</a> ·
+        <a href="/creditos">Créditos</a>
+    </nav>
+
+    <script>
+        const logoImage = document.getElementById('logo-image');
+        logoImage.addEventListener('contextmenu', (e) => e.preventDefault());
+
+        // Aplica o tema correto ao logótipo
+        const savedTheme = localStorage.getItem('palavrinhaTheme') || 'light';
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            logoImage.src = '/palavrinha-night.svg';
+        }
+    </script>
+</body>
+</html>
