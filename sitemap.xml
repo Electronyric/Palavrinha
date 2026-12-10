@@ -1,182 +1,259 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://jogopalavrinha.com/</loc>
-    <lastmod>2025-09-23</lastmod> <changefreq>daily</changefreq>
-    <priority>1.00</priority>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/blog.html</loc>
-    <lastmod>2025-09-18</lastmod> 
-    <changefreq>daily</changefreq> 
-    <priority>0.90</priority>
+    <loc>https://jogopalavrinha.com/blog</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/politica-de-privacidade.html</loc>
-    <lastmod>2025-08-18</lastmod> 
-    <changefreq>yearly</changefreq>
-    <priority>0.70</priority>
+    <loc>https://jogopalavrinha.com/sobre</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/creditos.html</loc>
-    <lastmod>2025-08-18</lastmod> 
-    <changefreq>yearly</changefreq> 
-    <priority>0.70</priority>
+    <loc>https://jogopalavrinha.com/contacto</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
- 
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-18.html</loc>
+    <loc>https://jogopalavrinha.com/politica-de-privacidade</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/creditos</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-21</loc>
+    <lastmod>2025-10-21</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-20</loc>
+    <lastmod>2025-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-19</loc>
+    <lastmod>2025-10-19</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-18</loc>
+    <lastmod>2025-10-18</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-17</loc>
+    <lastmod>2025-10-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-16</loc>
+    <lastmod>2025-10-16</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-15</loc>
+    <lastmod>2025-10-15</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-14</loc>
+    <lastmod>2025-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-13</loc>
+    <lastmod>2025-10-13</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-12</loc>
+    <lastmod>2025-10-12</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-11</loc>
+    <lastmod>2025-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-10</loc>
+    <lastmod>2025-10-10</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-09</loc>
+    <lastmod>2025-10-09</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-08</loc>
+    <lastmod>2025-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-07</loc>
+    <lastmod>2025-10-07</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-06</loc>
+    <lastmod>2025-10-06</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-05</loc>
+    <lastmod>2025-10-05</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-04</loc>
+    <lastmod>2025-10-04</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-03</loc>
+    <lastmod>2025-10-03</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-02</loc>
+    <lastmod>2025-10-02</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-10-01</loc>
+    <lastmod>2025-10-01</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-30</loc>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-29</loc>
+    <lastmod>2025-09-29</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-28</loc>
+    <lastmod>2025-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-27</loc>
+    <lastmod>2025-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-26</loc>
+    <lastmod>2025-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-25</loc>
+    <lastmod>2025-09-25</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-24</loc>
+    <lastmod>2025-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-23</loc>
+    <lastmod>2025-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-22</loc>
+    <lastmod>2025-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-21</loc>
+    <lastmod>2025-09-21</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-20</loc>
+    <lastmod>2025-09-20</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-19</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-18</loc>
     <lastmod>2025-09-18</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-17.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-17</loc>
     <lastmod>2025-09-17</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-16.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-16</loc>
     <lastmod>2025-09-16</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-15.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-15</loc>
     <lastmod>2025-09-15</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-14.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-14</loc>
     <lastmod>2025-09-14</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-13.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-13</loc>
     <lastmod>2025-09-13</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-12.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-12</loc>
     <lastmod>2025-09-12</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-11.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-11</loc>
     <lastmod>2025-09-11</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-10.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-10</loc>
     <lastmod>2025-09-10</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-09.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-09</loc>
     <lastmod>2025-09-09</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
- 
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-08.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-08</loc>
     <lastmod>2025-09-08</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
- 
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-07.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-07</loc>
     <lastmod>2025-09-07</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
- 
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-06.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-06</loc>
     <lastmod>2025-09-06</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
- 
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-05.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-05</loc>
     <lastmod>2025-09-05</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
-      <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-04.html</loc>
+  <url>
+    <loc>https://jogopalavrinha.com/posts/2025-09-04</loc>
     <lastmod>2025-09-04</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-03.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-03</loc>
     <lastmod>2025-09-03</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-02.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-02</loc>
     <lastmod>2025-09-02</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-09-01.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-09-01</loc>
     <lastmod>2025-09-01</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-31.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-31</loc>
     <lastmod>2025-08-31</lastmod>
-    <changefreq>never</changefreq> 
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-30.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-30</loc>
     <lastmod>2025-08-30</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-29.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-29</loc>
     <lastmod>2025-08-29</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-28.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-28</loc>
     <lastmod>2025-08-28</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-27.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-27</loc>
     <lastmod>2025-08-27</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-26.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-26</loc>
     <lastmod>2025-08-26</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://jogopalavrinha.com/posts/2025-08-25.html</loc>
+    <loc>https://jogopalavrinha.com/posts/2025-08-25</loc>
     <lastmod>2025-08-25</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.80</priority>
   </url>
 </urlset>
