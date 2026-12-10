@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="fav.ico" type="image/x-icon">
+    <link rel="icon" href="/fav.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Créditos e agradecimentos do Palavrinha: desenvolvimento por Electronyric, inspirado no Wordle de Josh Wardle, com recursos e ícones de código aberto.">
     <title>Créditos - Palavrinha</title>
     <meta property="og:title" content="Créditos - Palavrinha" />
     <meta property="og:description" content="Créditos e agradecimentos do Palavrinha: desenvolvimento por Electronyric, inspirado no Wordle de Josh Wardle, com recursos e ícones de código aberto." />
     <meta property="og:image" content="https://jogopalavrinha.com/share-img.png" />
-    <meta property="og:url" content="https://jogopalavrinha.com/creditos.html" />
+    <meta property="og:url" content="https://jogopalavrinha.com/creditos" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Palavrinha" />
-    <link rel="canonical" href="https://jogopalavrinha.com/creditos.html" />
+    <link rel="canonical" href="https://jogopalavrinha.com/creditos" />
     <style>
         :root {
             --cor-fundo: #ffffff;
@@ -71,13 +71,22 @@
         li {
             margin-bottom: 10px;
         }
+        .site-nav {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            font-size: 0.9rem;
+        }
+        .site-nav a {
+            color: #fff;
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <a href="index.html" title="Voltar ao Jogo">
-                <img id="logo-image" src="palavrinha.svg" alt="Logótipo Palavrinha">
+            <a href="/" title="Voltar ao Jogo">
+                <img id="logo-image" src="/palavrinha.svg" alt="Logótipo Palavrinha">
             </a>
         </div>
         <h1>Créditos e Agradecimentos</h1>
@@ -96,16 +105,23 @@
         <h3>Ícones</h3>
         <p>Os ícones utilizados na interface foram criados por:</p>
         <ul>
-            <!-- IMPORTANTE: Substitua os exemplos abaixo pelos créditos corretos dos seus ícones -->
-            <li><strong>Ícone de Ajuda:</strong>Electronyric</li>
+            <li><strong>Ícone de Ajuda:</strong> Electronyric</li>
             <li><strong>Ícone de Estatísticas:</strong> Electronyric</li>
             <li><strong>Ícone de Contraste:</strong> <a href="https://www.flaticon.com/free-icons/blind" title="blind icons">Blind icons created by Creatype - Flaticon</a></li>
-            <li><strong>Ícone de Tema (Lua/Sol):</strong> Lorc <a href="url">https://lorcblog.blogspot.com/</a></li>
+            <li><strong>Ícone de Tema (Lua/Sol):</strong> Lorc (<a href="https://lorcblog.blogspot.com/" target="_blank" rel="noopener noreferrer">lorcblog.blogspot.com</a>)</li>
             <li><strong>Ícone de Fechar:</strong> Electronyric</li>
         </ul>
 
-        <p><a href="index.html">Voltar ao Jogo</a></p>
+        <p><a href="/">Voltar ao Jogo</a></p>
     </div>
+    <nav class="site-nav" aria-label="Ligações do site">
+        <a href="/">Jogar</a> ·
+        <a href="/blog">Blog</a> ·
+        <a href="/sobre">Sobre</a> ·
+        <a href="/contacto">Contacto</a> ·
+        <a href="/politica-de-privacidade">Privacidade</a> ·
+        <a href="/creditos">Créditos</a>
+    </nav>
 
     <script>
         const logoImage = document.getElementById('logo-image');
@@ -115,7 +131,7 @@
         const savedTheme = localStorage.getItem('palavrinhaTheme') || 'light';
         if (savedTheme === 'dark') {
             document.body.classList.add('dark-mode');
-            logoImage.src = 'palavrinha-night.svg';
+            logoImage.src = '/palavrinha-night.svg';
         }
     </script>
 </body>

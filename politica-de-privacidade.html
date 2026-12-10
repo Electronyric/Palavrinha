@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="fav.ico" type="image/x-icon">
+    <link rel="icon" href="/fav.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Política de Privacidade do Palavrinha: como são tratados os seus dados, o uso de localStorage e a publicidade do Google AdSense.">
     <title>Política de Privacidade - Palavrinha</title>
     <meta property="og:title" content="Política de Privacidade - Palavrinha" />
     <meta property="og:description" content="Política de Privacidade do Palavrinha: como são tratados os seus dados, o uso de localStorage e a publicidade do Google AdSense." />
     <meta property="og:image" content="https://jogopalavrinha.com/share-img.png" />
-    <meta property="og:url" content="https://jogopalavrinha.com/politica-de-privacidade.html" />
+    <meta property="og:url" content="https://jogopalavrinha.com/politica-de-privacidade" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Palavrinha" />
-    <link rel="canonical" href="https://jogopalavrinha.com/politica-de-privacidade.html" />
+    <link rel="canonical" href="https://jogopalavrinha.com/politica-de-privacidade" />
     <style>
         :root {
             --cor-fundo: #ffffff;
@@ -64,13 +64,22 @@
             border-bottom: 1px solid #ddd;
             padding-bottom: 10px;
         }
+        .site-nav {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            font-size: 0.9rem;
+        }
+        .site-nav a {
+            color: #fff;
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <a href="index.html" title="Voltar ao Jogo">
-                <img id="logo-image" src="palavrinha.svg" alt="Logótipo Palavrinha">
+            <a href="/" title="Voltar ao Jogo">
+                <img id="logo-image" src="/palavrinha.svg" alt="Logótipo Palavrinha">
             </a>
         </div>
         <h1>Política de Privacidade para o Palavrinha</h1>
@@ -98,6 +107,14 @@
         
         <p><em>Esta política foi atualizada pela última vez em 20 de agosto de 2025.</em></p>
     </div>
+    <nav class="site-nav" aria-label="Ligações do site">
+        <a href="/">Jogar</a> ·
+        <a href="/blog">Blog</a> ·
+        <a href="/sobre">Sobre</a> ·
+        <a href="/contacto">Contacto</a> ·
+        <a href="/politica-de-privacidade">Privacidade</a> ·
+        <a href="/creditos">Créditos</a>
+    </nav>
 
     <script>
         const logoImage = document.getElementById('logo-image');
@@ -107,7 +124,7 @@
         const savedTheme = localStorage.getItem('palavrinhaTheme') || 'light';
         if (savedTheme === 'dark') {
             document.body.classList.add('dark-mode');
-            logoImage.src = 'palavrinha-night.svg';
+            logoImage.src = '/palavrinha-night.svg';
         }
     </script>
 </body>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +9,14 @@
     
     <meta property="og:title" content="A Palavrinha de Ontem: PORTO" />
     <meta property="og:description" content="Descubra a origem do nome 'Porto', vindo do latim Portus Cale. Explore como o nome deste antigo porto romano deu origem ao nome de Portugal e do seu famoso vinho." />
-    <meta property="og:image" content="https://jogopalavrinha.com/images/post-porto.png" /> <meta property="og:url" content="https://jogopalavrinha.com/posts/2025-09-11.html" />
+    <meta property="og:image" content="https://jogopalavrinha.com/images/post-porto.png" /> <meta property="og:url" content="https://jogopalavrinha.com/posts/2025-09-11" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Palavrinha" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="article:published_time" content="2025-09-11" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://jogopalavrinha.com/posts/2025-09-11" />
+    <link rel="icon" href="/fav.ico" type="image/x-icon">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -57,6 +64,35 @@
             color: #3d9fc1;
         }
     </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Palavrinha #18: PORTO",
+        "description": "Descubra a origem do nome 'Porto', vindo do latim Portus Cale. Explore como o nome deste antigo porto romano deu origem ao nome de Portugal e do seu famoso vinho.",
+        "image": [
+            "https://jogopalavrinha.com/images/post-porto.png"
+        ],
+        "datePublished": "2025-09-11",
+        "inLanguage": "pt-PT",
+        "mainEntityOfPage": "https://jogopalavrinha.com/posts/2025-09-11",
+        "url": "https://jogopalavrinha.com/posts/2025-09-11",
+        "author": {
+            "@type": "Person",
+            "name": "Electronyric",
+            "url": "https://jogopalavrinha.com/sobre"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Palavrinha",
+            "url": "https://jogopalavrinha.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://jogopalavrinha.com/palavrinha.png"
+            }
+        }
+    }
+    </script>
 </head>
 <body class="text-gray-800">
 
@@ -65,8 +101,8 @@
         <div class="post-container bg-white rounded-2xl shadow-lg p-6 md:p-10">
             
             <header class="text-center border-b border-gray-200 pb-6 mb-8">
-                <a href="../index.html" class="inline-block mb-6">
-                    <img id="logo-image" src="../palavrinha.png" alt="Logótipo Palavrinha" class="h-12">
+                <a href="/" class="inline-block mb-6">
+                    <img id="logo-image" src="/palavrinha.png" alt="Logótipo Palavrinha" class="h-12">
                 </a>
                 <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">Palavrinha #18: PORTO</h1>
                 <p class="post-meta text-gray-500 mt-3">Publicado a 11 de setembro de 2025</p>
@@ -104,11 +140,19 @@
             </article>
             
             <footer class="text-center mt-10 pt-6 border-t border-gray-200">
-                <a href="../blog.html" class="text-blue-600 font-semibold hover:underline">
+                <a href="/blog" class="text-blue-600 font-semibold hover:underline">
                     ← Voltar ao Blog
                 </a>
             </footer>
         </div>
+    <nav class="mt-8 text-center text-sm text-white" aria-label="Ligações do site">
+            <a href="/" class="hover:underline">Jogar</a> ·
+            <a href="/blog" class="hover:underline">Blog</a> ·
+            <a href="/sobre" class="hover:underline">Sobre</a> ·
+            <a href="/contacto" class="hover:underline">Contacto</a> ·
+            <a href="/politica-de-privacidade" class="hover:underline">Privacidade</a> ·
+            <a href="/creditos" class="hover:underline">Créditos</a>
+        </nav>
     </div>
 
     <script>
@@ -121,9 +165,9 @@
                 const savedTheme = localStorage.getItem('palavrinhaTheme') || 'light';
                 if (savedTheme === 'dark') {
                     document.body.classList.add('dark-mode');
-                    logoImage.src = 'https://jogopalavrinha.com/palavrinha-night.svg';
+                    logoImage.src = '/palavrinha-night.svg';
                 } else {
-                    logoImage.src = 'https://jogopalavrinha.com/palavrinha.png';
+                    logoImage.src = '/palavrinha.png';
                 }
             }
         });
