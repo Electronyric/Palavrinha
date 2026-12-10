@@ -19,6 +19,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 PAGINAS = [
     "index.html",
     "blog.html",
+    "dicas.html",
     "sobre.html",
     "contacto.html",
     "politica-de-privacidade.html",
